@@ -1,0 +1,295 @@
+@font-face {
+    font-family: "DM Sans";
+    src: url(assets/fonts/DMSans-VariableFont_opsz\,wght.ttf);
+}
+
+body {
+    background-color: #f0ecec;
+    font-family: "DM Sans", sans-serif;
+}
+
+
+h5 {
+    font-size: 3rem;
+    font-style: initial;
+    color: black;
+    font-weight: 400;
+}
+
+h5 span {
+    color: rgb(177, 0, 241);
+    font-style: italic;
+}
+
+.card {
+    display: grid;
+    grid-template-rows: 4/1fr;
+    grid-template-columns: repeat(4, 300px);
+    gap: 20px;
+    justify-content: center;
+
+    grid-template-areas:
+        "left center center sidebar"
+        "left center center sidebar"
+        "leftDown centerMain centerMainTwo sidebar"
+        "leftDown centerDown1 flow flow";
+}
+
+
+.left {
+    background-color: antiquewhite;
+    grid-area: left;
+    border-radius: 10px;
+    line-height: 0.8;
+}
+
+.left h5 {
+    margin-left: 50px;
+}
+
+.left img {
+    width: 200px;
+    margin-left: 50px;
+    translate: 0 -30px;
+}
+
+.header {
+    background-color: #7650dc;
+    grid-area: center;
+    height: 350px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    line-height: 0.8;
+}
+
+.header span {
+    color: #ffcb6b;
+}
+
+.header #faster {
+    font-style: italic;
+    color: white;
+}
+
+.header p,
+img {
+    font-size: 18px;
+}
+
+.sidebar {
+    background: #dacffc;
+    grid-area: sidebar;
+    overflow: hidden;
+    padding: 0 20px;
+    height: 683px;
+    border-radius: 10px;
+}
+
+.sidebar img {
+    width: 420px;
+    margin-left: 25px;
+    translate: 0 -40px;
+}
+
+.sidebar p {
+    font-size: 20px;
+    translate: 0 -40px;
+
+}
+
+.sidebar h5 {
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.centerone {
+    background-color: rgba(255, 255, 255, 0.859);
+    grid-area: centerMain;
+    padding: 20px 30px;
+    overflow: hidden;
+    height: 200px;
+    border-radius: 10px;
+    translate: 0 -60px;
+}
+
+.centerone img {
+    width: 350px;
+}
+
+.centerone h5 {
+    translate: 0 -20px;
+    font-size: 31px;
+    line-height: 0.8;
+    font-weight: 600;
+}
+
+
+.centertwo {
+    grid-area: centerMainTwo;
+    background-color: #ffcb6b;
+    border-radius: 10px;
+    padding: 20px 30px;
+    height: 200px;
+    overflow: hidden;
+    translate: 0 -60px;
+
+}
+
+.centertwo h5 {
+    translate: 0 -20px;
+    font-size: 28px;
+    line-height: 0.8;
+    font-weight: bold;
+}
+
+
+.centertwo img {
+    width: 250px;
+    translate: 0 -50px;
+}
+
+.blowdownLeft {
+    border-radius: 10px;
+    height: 430px;
+    padding: 0 30px;
+    grid-area: leftDown;
+    background-color: #ffcb6b;
+}
+
+.blowdownLeft h5 {
+    font-weight: bold;
+    line-height: 0.8;
+    translate: 0 -60px;
+
+}
+
+.blowdownLeft img {
+    width: 230px;
+    height: 230px;
+    translate: 0 -120px;
+}
+
+.centerDown1 {
+    padding: 20px 30px;
+    height: 200px;
+    border-radius: 10px;
+    grid-area: centerDown1;
+    translate: 0 -68px;
+    background-color: rgba(255, 255, 255, 0.859);
+}
+
+.centerDown1 h2 {
+    font-size: 4rem;
+    font-weight: 500;
+    translate: 0 -50px;
+}
+
+.centerDown1 p {
+    translate: 0 -100px;
+}
+
+.centerDown1 img {
+    width: 230px;
+    translate: 0 -90px;
+}
+
+.flow {
+    background-color: #7650dc;
+    border-radius: 10px;
+    grid-area: flow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 30px;
+    height: 240px;
+    translate: 0 -68px;
+
+}
+
+.flow h5 {
+    font-size: 45px;
+    color: white;
+}
+
+.flow img {
+    width: 200px;
+    height: 200px;
+}
+
+
+@media screen and (max-width:1256px) {
+    .card {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .header {
+        order: -1;
+        translate: 0 0;
+    }
+
+    .centerone {
+        width: 650px;
+        order: 1;
+        translate: 0 0;
+
+    }
+
+    .centertwo {
+        order: 2;
+        translate: 0 0;
+
+    }
+
+    .sidebar {
+        order: 3;
+        translate: 0 0;
+        height: fit-content;
+    }
+
+    .sidebar img{
+        width: 323px;
+        margin-left: 0;
+        
+    }
+
+    .flow {
+        flex-direction: column;
+        order: 4;
+        translate: 0 0;
+        height: fit-content;
+        text-align: center;
+    }
+
+    .flow img{
+        translate: 0 50px;
+    }
+
+    .centerDown1 {
+        width: 80%;
+        order: 5;
+        translate: 0 0;
+
+    }
+
+    .left {
+        order: 6;
+        translate: 0 0;
+        height: fit-content;
+    }
+
+    .left h5{
+        font-size: 30px;
+    }
+
+    .left img{
+        translate: 0 0;
+    }
+
+    .blowdownLeft {
+        order: 7;
+        translate: 0 0;
+    }
+}
